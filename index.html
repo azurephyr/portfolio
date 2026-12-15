@@ -102,10 +102,13 @@
 
   /* prices */
   .price-rows{border-top:1px solid var(--line);margin:0 0 28px}
-  .price-row{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;gap:4px 32px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+  .price-row{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;gap:4px 32px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
   .price-row .name{grid-column:1;grid-row:1;font-family:var(--display);font-size:1.02rem;font-weight:500}
-  .price-row .when{grid-column:1;grid-row:2;color:var(--dim);font-size:14px}
-  .price-row .val{grid-column:2;grid-row:1/span 2;align-self:center;text-align:right;font-family:var(--display);font-size:1.08rem;font-weight:600;color:#fff;white-space:nowrap}
+  .price-row .desc{grid-column:1;grid-row:2;color:var(--muted);font-size:15px;line-height:1.5;margin-top:6px;max-width:52ch}
+  .price-row .when{grid-column:1;grid-row:3;color:var(--dim);font-size:14px;margin-top:4px}
+  .price-row .val{grid-column:2;grid-row:1/span 3;align-self:center;text-align:right;font-family:var(--display);font-size:1.08rem;font-weight:600;color:#fff;white-space:nowrap}
+  .robux-note{color:var(--muted);font-size:14.5px;margin:0 0 20px}
+  @media(max-width:520px){.price-row .val{white-space:normal;text-align:right}}
   .terms{color:var(--muted);margin:0;max-width:64ch}
   .stamp{color:var(--dim);font-size:14px;margin:26px 0 0}
 
@@ -235,11 +238,12 @@
         <p class="sec-lead">Fixed prices per job, quoted before I start.</p>
       </div>
       <div class="price-rows">
-        <div class="price-row reveal"><span class="name">Small fix or a single mechanic</span><span class="when">Same day</span><span class="val">$10 to $15</span></div>
-        <div class="price-row reveal"><span class="name">One complete system, or a full UI screen</span><span class="when">2 to 4 days</span><span class="val">$30 to $50</span></div>
-        <div class="price-row reveal"><span class="name">Bigger core systems: combat, inventory, saving, progression</span><span class="when">1 to 2 weeks</span><span class="val">from $80</span></div>
-        <div class="price-row reveal"><span class="name">Hourly</span><span class="when">By arrangement</span><span class="val">$15 to $20</span></div>
+        <div class="price-row reveal"><span class="name">Small fix or a single mechanic</span><span class="desc">One bug, one broken button or UI element, or a small tweak to something that already exists.</span><span class="when">Same day · depending on the fix</span><span class="val">500 to 1,000 R$</span></div>
+        <div class="price-row reveal"><span class="name">One complete system, or a full UI screen</span><span class="desc">One complete feature end to end: a shop with items and saving, or a rebirth system with its screen.</span><span class="when">2 to 4 days</span><span class="val">5,000 R$</span></div>
+        <div class="price-row reveal"><span class="name">Bigger core systems: combat, inventory, saving, progression</span><span class="desc">The backbone the other systems plug into: combat, saving, inventory, the game's economy.</span><span class="when">1 to 2 weeks</span><span class="val">15,000 R$</span></div>
+        <div class="price-row reveal"><span class="name">Hourly</span><span class="desc">For work that does not fit a fixed job.</span><span class="when">By arrangement</span><span class="val">1,000 R$ an hour</span></div>
       </div>
+      <p class="robux-note reveal">Prices are in Robux, set before Roblox's 30% cut.</p>
       <p class="terms reveal">Half up front, the rest once you have tested the work. Two rounds of revisions are included, and bugs I caused I fix for free. You own the code when it is paid for.</p>
       <p class="stamp reveal">Prices checked December 2026.</p>
     </div>
